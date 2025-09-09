@@ -1,0 +1,30 @@
+{
+	"name": "com.neumont.kore",
+	"version": "1.0.0",
+	"displayName": "Kore",
+	"description": "Core scripts and assets for Unity startup projects. Includes common utilities, extensions, and foundational systems to accelerate development.",
+	"unity": "6.2",
+	"unityRelease": "0f1",
+	"documentationUrl": "https://github.com/neumont-gamedev/kore#readme",
+	"changelogUrl": "https://github.com/neumont-gamedev/kore/blob/main/CHANGELOG.md",
+	"licensesUrl": "https://github.com/neumont-gamedev/kore/blob/main/LICENSE",
+	"keywords": [
+		"unity",
+		"utilities",
+		"extensions",
+		"startup",
+		"core",
+		"foundation"
+	],
+	"author": {
+		"name": "Raymond Maple",
+		"email": "rmaple@neumont.edu"
+	},
+	"samples": [
+		{
+			"displayName": "Basic Setup",
+			"description": "Shows basic usage of Kore utilities and systems",
+			"path": "Samples~/BasicSample"
+		}
+	]
+}
